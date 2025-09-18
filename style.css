@@ -1,0 +1,14 @@
+#a1{
+    position:fixed;
+}
+#b1{
+    position:relative;
+    top:400px;
+    border:2px solid blue;
+}
+#c1{
+    position:absolute;
+    top:200px;
+    left:0;
+     border:2px solid red;
+}
